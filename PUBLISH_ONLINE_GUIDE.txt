@@ -1,0 +1,129 @@
+LINGUAHUB — COMPLETE WEBSITE + ONLINE PUBLISHING GUIDE
+=====================================================
+
+WHAT YOU HAVE
+-------------
+A responsive, six-page educational website built with HTML, CSS, and JavaScript.
+It works on desktop, tablet, and phone screens.
+
+PAGES
+-----
+1. index.html                 Home
+2. english-learning.html      English Learning
+3. literature.html           Literature
+4. communication.html         Communication
+5. digital-literacy.html      Digital Literacy
+6. resources.html             Learning Resources
+
+Shared files:
+- assets/style.css
+- assets/script.js
+
+IMPORTANT
+---------
+The website is static. You do not need PHP, MySQL, XAMPP, or a paid hosting plan
+to publish this version. It can be hosted free using GitHub Pages or Netlify.
+
+OPTION A — PUBLISH FREE USING GITHUB PAGES
+------------------------------------------
+
+PART 1: Create a GitHub account
+1. On your computer, open https://github.com/
+2. Select Sign up and create a free account.
+3. Verify your email address and sign in.
+
+PART 2: Create a website repository
+1. Click the + icon near the top-right of GitHub.
+2. Choose New repository.
+3. Enter this repository name: linguahub
+4. Select Public.
+5. Select Create repository.
+
+PART 3: Upload the website files
+1. Open the new linguahub repository.
+2. Select Add file, then Upload files.
+3. Open the extracted LinguaHub folder on your computer.
+4. Select and upload the website files and folders:
+   - index.html
+   - english-learning.html
+   - literature.html
+   - communication.html
+   - digital-literacy.html
+   - resources.html
+   - assets folder (including style.css and script.js)
+   - README.txt
+5. Make sure index.html is at the TOP LEVEL of the repository.
+   Do not upload only a folder containing these files.
+6. Scroll down and click Commit changes.
+
+PART 4: Turn on GitHub Pages
+1. In your repository, open Settings.
+2. In the left menu, select Pages.
+3. Under Build and deployment, choose Deploy from a branch.
+4. Under Branch, choose main.
+5. For the folder, choose / (root).
+6. Click Save.
+7. Wait a few minutes. Refresh the Pages settings page if needed.
+8. GitHub will show your published website address.
+
+Your website address will usually look like:
+https://YOUR-GITHUB-USERNAME.github.io/linguahub/
+
+Replace YOUR-GITHUB-USERNAME with your actual GitHub username.
+The exact address is shown in your repository's Settings > Pages.
+
+PART 5: Open it on your phone
+1. Make sure the GitHub Pages deployment has finished.
+2. Send the published website address to your phone, or scan a QR code
+   made from that address.
+3. Open the link in Chrome, Safari, or another mobile browser.
+4. Test the navigation menu, theme button, quiz, glossary search, and all pages.
+
+OPTION B — QUICK PUBLISH USING NETLIFY
+--------------------------------------
+1. Open https://app.netlify.com/drop on your computer.
+2. Sign in or create a free Netlify account.
+3. Drag the extracted LinguaHub website folder onto the upload area.
+4. Wait for the upload and deployment to finish.
+5. Netlify will provide a public website URL.
+6. Open that URL on your phone.
+
+If Netlify asks for a folder, choose the folder that directly contains index.html.
+Keep the assets folder beside the HTML files.
+
+HOW TO EDIT THE WEBSITE
+-----------------------
+1. Open Visual Studio Code.
+2. Choose File > Open Folder.
+3. Select the extracted LinguaHub folder.
+4. Edit the page you want:
+   - Home content: index.html
+   - English lessons: english-learning.html
+   - Literature content: literature.html
+   - Communication content: communication.html
+   - Digital literacy content: digital-literacy.html
+   - Glossary and study tips: resources.html
+   - Colors, layout, mobile styling: assets/style.css
+   - Interactive functions: assets/script.js
+5. Save your changes.
+6. Preview locally using the Live Server extension.
+
+HOW TO UPDATE THE ONLINE VERSION
+--------------------------------
+After editing, upload the changed files to the same GitHub repository and commit
+the changes. GitHub Pages will publish the update automatically after deployment.
+For Netlify Drop, upload the updated site folder again.
+
+TROUBLESHOOTING
+---------------
+- If the page is blank, check that index.html is at the repository root.
+- If styling is missing, make sure the assets folder was uploaded with its files.
+- If a page link does not work, check the HTML filename and spelling.
+- If the site is not online yet, wait a few minutes and check Settings > Pages.
+- If the phone shows an older version, refresh the page or clear the browser cache.
+
+PRIVACY AND SECURITY
+--------------------
+This is a public website when published. Do not add private phone numbers,
+passwords, student records, personal addresses, or confidential information.
+The current version has no login system, database, or server-side storage.
