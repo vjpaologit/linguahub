@@ -1,0 +1,2 @@
+# linguahub
+for educational purposes
